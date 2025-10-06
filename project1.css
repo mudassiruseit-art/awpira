@@ -1,0 +1,567 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.back{
+  height: 70px;
+  width: 100%;
+  background-color: black;
+  font-size: 30px;
+  color: aliceblue;
+  
+}
+#khan{
+    display: inline;
+    
+    width: 100px;
+   padding: 14px 40px;
+   background-image: linear-gradient(45deg, #df4881, #c430d7);
+   font-size: 15px;
+   border-radius: 30px;
+   border-top-right-radius: 10%;
+   transition: 0.5s;
+ 
+}
+.bow{
+    height: 1030px;
+    width: 100%;
+    background-image: url("/Leonardo_Phoenix_10_Minimal_background_featuring_a_smooth_grad_3.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+nav{
+    height: 100px;
+    width: 100%;
+    background-color: antiquewhite;
+    position: sticky;
+    top: 0px;
+    z-index: 1000;
+}
+ul{
+    padding-left: 600px;
+    justify-content: center;
+    text-align: center;
+}
+li{
+    display: inline;
+    padding-left: 10px;
+    font-size: 30px;
+        justify-content: center;
+    text-align: center;
+    margin: 20px;
+}
+ul li:hover{
+   color: #c430d7;
+   border-bottom: 10px solid black;
+   box-shadow: 0 0  60px green;
+   transition: 0.1s;
+}
+.hero{
+   
+    position: absolute;
+    top: 200px;
+    left: 200px;
+    animation: moveupdown 7s ease-in-out infinite;
+}
+@keyframes moveupdown{
+    0%{
+        transform: translateY(0);
+    }
+    50%{
+        transform: translateY(300px);
+    }
+    100%{
+        transform: translateY(0);
+    }
+}
+#slow{
+    position: absolute;
+    top: 200px;
+    left: 1000px;
+}
+.dep{
+     position: absolute;
+    top: 350px;
+    left: 1500px;
+    animation: linearinfinite 5s ease-in  infinite;
+    height: 80px;
+}
+@keyframes  linearinfinite{
+    0%{
+        transform: translateX(300px);
+    }
+    50%{
+       transform: translateX(0px);
+    }
+   
+}
+.dix{
+     font-size: 105px;
+     position: absolute;
+     top: 580px;
+     left: 50px;
+     color: rgb(56, 50, 168);
+}
+.pic{
+     position: absolute;
+     top: 900px;
+     left: 770px;
+   animation: anim 7s ease-in-out infinite;
+}
+@keyframes anim{
+    0%{
+        transform: translateY(0);
+    }
+    50%{
+        transform: translateY(150px);
+    }
+    100%{
+        transform: translateY(0);
+    }
+}
+#boor {
+  position: absolute;
+  top: 1030px;
+  left: 1600px;
+  animation: bow 7s ease-in-out infinite;
+}
+
+@keyframes bow {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-150px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+.about{
+    width: 300px;
+   padding: 14px 40px;
+   background-image: linear-gradient(45deg, #df4881, #c430d7);
+   font-size: 15px;
+   border-radius: 30px;
+   border-top-right-radius: 10%;
+   transition: 0.5s;
+   position: absolute;
+    top: 1200px;
+    left: 40%;
+    font-size: 25px;
+    box-shadow: 12px 12px 2px 1px #de9e9e;
+}
+.about:hover{
+    box-shadow: -12px 12px 2px -1px #de9e9e;
+}
+.sammad{
+    position: absolute;
+    top: 1300px;
+    left: 20px;
+}
+img{
+    border-radius: 20px;
+}
+.bilal{
+     position: absolute;
+    top: 1370px;
+    left: 430px;
+}
+.emad{
+     position: absolute;
+    top: 1360px;
+    left: 990px;
+    font-size: 95px;
+    
+}
+#star{
+      position: absolute;
+    top: 1790px;
+    left: 1130px;
+    font-size: 45px;
+}
+.jahan{
+    position: absolute;
+    top: 1790px;
+    left: 1480px;
+     
+}
+#iman{
+      position: absolute;
+    top: 1790px;
+    left: 1600px;
+     font-size: 45px;
+}
+.meem{
+    position: absolute;
+    top: 1970px;
+    left: 1000px;
+}
+.sub{
+    position: absolute;
+    top: 300px;
+    left: 200px;
+     width: 300px;
+   padding: 14px 40px;
+   background-image: linear-gradient(45deg, #df4881, #c430d7);
+   font-size: 15px;
+   border-radius: 30px;
+   border-top-right-radius: 10%;
+   transition: 0.5s;
+      font-size: 25px;
+    box-shadow: 12px 12px 2px 1px #de9e9e;
+}
+.sub:hover{
+    box-shadow: -12px 12px 2px -1px #de9e9e;
+}
+.glass{
+    position: absolute;
+    top: 370px;
+    left: 220px;
+}
+#stem{
+     position: absolute;
+    top: 370px;
+    left: 450px;
+}
+.submo{
+    position: absolute;
+     top: 1920px;
+     left: 20px;
+}
+.momen{
+    position: absolute;
+     top: 2620px;
+     background-color: 	rgb(255, 230, 230);
+     height: 500px;
+     width: 100%;
+}
+.spe{
+    position: absolute;
+    top: 200px;
+    left: 500px;
+}
+#zaban{
+       position: absolute;
+    top: 100px;
+    left: 10px;
+    height: 200px;
+ 
+}
+.boom{
+    position: absolute;
+     top: 3320px;
+     left: 40%;
+}
+.web{
+    
+     width: 300px;
+   padding: 14px 40px;
+   background-image: linear-gradient(45deg, #df4881, #c430d7);
+   font-size: 15px;
+   border-radius: 30px;
+   border-top-right-radius: 10%;
+   transition: 0.5s;
+      font-size: 25px;
+    box-shadow: 12px 12px 2px 1px #de9e9e;
+
+}
+.web:hover{
+    box-shadow: -12px 12px 2px -1px #de9e9e;
+    background: transparent;
+}
+.oop{
+    position: absolute;
+    top: 3540px;
+    left: 600px;
+    animation: moveup 1s ease forwards;
+}
+@keyframes moveup{
+    from{
+        transform: translateY(0);
+        opacity: 1;
+    }
+    to{
+        transform: translateY(-40px);
+        opacity: 1;
+    }
+}
+.subline{
+    position: absolute;
+    top: 3740px;
+    height: 600px;
+    width: 100%;
+    
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    align-items: flex-start;
+    padding: 20px;
+    
+    
+}
+.box1{
+    height: 600px;
+    width: 500px;
+    border: 1px solid black;
+    border-radius: 20px;
+      background-color: #fff;
+
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+    
+}
+.box1:hover{
+  background: linear-gradient(135deg,  #f18b6d);
+    cursor: pointer;
+     color: #fff;
+    
+
+}
+.box2{
+    height: 600px;
+    width: 500px;
+    border: 1px solid black;
+    border-radius: 20px;
+}
+.box2:hover{
+  background: linear-gradient(135deg,  #f18b6d);
+    cursor: pointer;
+     color: #fff;
+    
+
+}
+.box3{
+    height: 600px;
+    width: 500px;
+    border: 1px solid black;
+    border-radius: 20px;
+}
+.box3:hover{
+  background: linear-gradient(135deg,  #f18b6d);
+    cursor: pointer;
+    color: #fff;
+
+}
+.box3{
+    height: 600px;
+    width: 500px;
+    border: 1px solid black;
+    border-radius: 20px;
+}
+.box4{
+    height: 600px;
+    width: 500px;
+    border: 1px solid black;
+    border-radius: 20px;
+}
+.box4:hover{
+  background: linear-gradient(135deg,  #f18b6d);
+    cursor: pointer;
+     color: #fff;
+    
+
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+.ayaz{
+    position: absolute;
+    top: 550px;
+    left: 50px;
+     width: 300px;
+   padding: 10px 10px;
+   background-image: linear-gradient(45deg, #df4881, #c430d7);
+   font-size: 15px;
+   border-radius: 30px;
+   border-top-right-radius: 10%;
+   transition: 0.5s;
+      font-size: 25px;
+    box-shadow: 12px 12px 2px 1px #de9e9e;
+
+}
+.ayaz:hover{
+    box-shadow: -12px 12px 2px -1px #de9e9e;
+}
+.salam{
+    position: absolute;
+    top: 550px;
+    left: 600px;
+     width: 300px;
+   padding: 10px 10px;
+   background-image: linear-gradient(45deg, #df4881, #c430d7);
+   font-size: 15px;
+   border-radius: 30px;
+   border-top-right-radius: 10%;
+   transition: 0.5s;
+      font-size: 25px;
+    box-shadow: 12px 12px 2px 1px #de9e9e;
+
+}
+.salam:hover{
+    box-shadow: -12px 12px 2px -1px #de9e9e;
+}
+.afridi{
+    position: absolute;
+    top: 550px;
+    left: 1100px;
+     width: 300px;
+   padding: 10px 10px;
+   background-image: linear-gradient(45deg, #df4881, #c430d7);
+   font-size: 15px;
+   border-radius: 30px;
+   border-top-right-radius: 10%;
+   transition: 0.5s;
+      font-size: 25px;
+    box-shadow: 12px 12px 2px 1px #de9e9e;
+
+}
+.afridi:hover{
+    box-shadow: -12px 12px 2px -1px #8f5e5e;
+}
+.shah{
+    position: absolute;
+    top: 550px;
+    left: 1600px;
+     width: 300px;
+   padding: 10px 10px;
+   background-image: linear-gradient(45deg, #df4881, #c430d7);
+   font-size: 15px;
+   border-radius: 30px;
+   border-top-right-radius: 10%;
+   transition: 0.5s;
+      font-size: 25px;
+    box-shadow: 12px 12px 2px 1px #de9e9e;
+
+}
+.shah:hover{
+    box-shadow: -12px 12px 2px -1px #de9e9e;
+}
+.membar{
+    height: 800px;
+    width: 100%;
+    background-color: rgb(255, 230, 230);
+    position: absolute;
+    top: 4600px;
+
+}
+.bool{
+    font-size: 25px; position: absolute; top: 580px; left: 55%; height: 180px; width: 870px;  background-color: #fff;
+}
+.sam{
+    position: absolute;
+    top: 550px;
+    left: 100px;
+}
+#ourteam{
+      position: absolute;
+    top: 1000px;
+    left: 47%;
+    text-align: center;
+   align-items: center;
+   justify-content: center;
+     width: 200px;
+   padding: 10px 10px;
+   background-image: linear-gradient(45deg, #df4881, #c430d7);
+   font-size: 15px;
+   border-radius: 30px;
+   border-top-right-radius: 10%;
+   transition: 0.5s;
+      font-size: 25px;
+    box-shadow: 12px 12px 2px 1px #de9e9e;
+
+}
+#ourteam:hover{
+    box-shadow: -12px 12px 2px -1px #de9e9e;
+}
+.white{
+    height: 880px;
+    width: 100%;
+ 
+    position: absolute;
+    top: 1300px;;
+}
+.doo{
+   height: 170px;
+    width: 800px;
+    
+    position: absolute;
+    top: 100px;
+    left: 90px;
+    border-radius: 20px;
+}
+.austan{
+    height: 170px;
+    width: 800px;
+  
+    position: absolute;
+    top: 285px;
+    left: 90px;
+    border-radius: 20px;
+}
+.speen{
+    height: 170px;
+    width: 800px;
+ 
+    position: absolute;
+    top: 475px;
+    left: 90px;
+    border-radius: 20px;
+}
+.dada{
+    height: 170px;
+    width: 800px;
+   
+    position: absolute;
+    top: 665px;
+    left: 90px;
+    border-radius: 20px;
+}
+.pakistan{
+    height: 740px;
+    width: 800px;
+
+    position: absolute;
+    top: 100px;
+    left: 930px;
+    border-radius: 20px;
+     /*   background-image: url("/teamThumb2_3.webp");*/
+     background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    animation: bilal 10s linear infinite;
+
+}
+@keyframes bilal{
+    0%{
+        background-image: url("/teamThumb2_5.webp");
+    }
+    50%{
+        background-image: url("/teamThumb2_3.webp");
+    }
+    100%{
+        background-image: url("/teamThumb2_2.webp");
+    }
+}
+.khana:hover{
+    background-color: #f18b6d;
+    cursor: pointer;
+}
+.salar{
+     position: absolute;
+    top: 1050px;
+    
+    height: 700px;
+    width: 100%;
+    background-image: url("/videoTourThumb1_1.jpg");
+     background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
